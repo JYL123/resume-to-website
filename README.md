@@ -10,9 +10,11 @@ Upload your resume. Get back a beautiful, self-contained HTML file you can deplo
 
 ## 🌐 Live Demo
 
-https://sample-resume-website.vercel.app/
+[Open the portfolio demo](https://jyl123.github.io/resume-to-website/)
 
-https://github.com/user-attachments/assets/21a6beaf-bbba-4bfe-bfa5-253ac01feac2
+![Preview of the sample portfolio demo](demo/preview.png)
+
+The demo is a fictional example, not a real person's resume. To deploy or update it, merge changes to `demo/` on `main`. The GitHub Actions workflow publishes it to GitHub Pages. On first setup, select **GitHub Actions** as the Pages build and deployment source in the repository's **Settings → Pages**.
 
 ---
 
